@@ -38,5 +38,6 @@ Git & GitHub 🔧
 ## 📫 Connect with Me
 
 <p>
-LinkedIn &nbsp;&nbsp;|&nbsp;&nbsp; Instagram &nbsp;&nbsp;|&nbsp;&nbsp; Twitter
+<a href="https://www.linkedin.com/in/ceren-bulut-0a073a257/" target="_blank">
+    LinkedIn
 </p>
