@@ -1,37 +1,42 @@
 # Hey 👋, I'm Ceren!
 
-🎓 Computer Engineering Student  
-💻 Passionate about Software Development  
-🚀 Currently learning Python & Web Technologies  
-📍 Turkey  
+<p>
+  🎓 Computer Engineering Student &nbsp;&nbsp;|&nbsp;&nbsp;
+  💻 Passionate about Software Development &nbsp;&nbsp;|&nbsp;&nbsp;
+  🚀 Learning Python & Web Technologies &nbsp;&nbsp;|&nbsp;&nbsp;
+  📍 Turkey
+</p>
 
 ---
 
 ## 🌟 About Me
 
-I am a computer engineering student who is constantly improving herself in software development.  
-I enjoy building projects, learning new technologies, and sharing what I learn.  
+<p>
+I am a computer engineering student who is constantly improving herself in software development. 
+I enjoy building projects, learning new technologies, and sharing what I learn.
+</p>
 
-Currently:
-- 🐍 Learning Python deeply  
-- 🌐 Working on web projects  
-- 📚 Improving my problem-solving skills  
+<p>
+🐍 Learning Python &nbsp;&nbsp;|&nbsp;&nbsp;
+🌐 Working on web projects &nbsp;&nbsp;|&nbsp;&nbsp;
+📚 Improving problem-solving skills
+</p>
 
 ---
 
 ## 🛠️ Languages and Tools
 
-- Python 🐍  
-- JavaScript ⚡  
-- HTML & CSS 🎨  
-- Git & GitHub 🔧  
+<p>
+Python 🐍 &nbsp;&nbsp;|&nbsp;&nbsp;
+JavaScript ⚡ &nbsp;&nbsp;|&nbsp;&nbsp;
+HTML & CSS 🎨 &nbsp;&nbsp;|&nbsp;&nbsp;
+Git & GitHub 🔧
+</p>
 
 ---
 
 ## 📫 Connect with Me
 
-- LinkedIn: https://www.linkedin.com/in/ceren-bulut-0a073a257/   
-
----
-
-## 
+<p>
+LinkedIn &nbsp;&nbsp;|&nbsp;&nbsp; Instagram &nbsp;&nbsp;|&nbsp;&nbsp; Twitter
+</p>
